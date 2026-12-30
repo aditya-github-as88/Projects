@@ -1,0 +1,9 @@
+fastapi
+fastapi-offline
+uvicorn
+python-multipart
+pyyaml
+pandas
+numpy
+streamlit
+requests
